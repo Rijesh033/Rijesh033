@@ -114,7 +114,7 @@ A cybersecurity-focused platform designed to help students identify suspicious j
 </p>
 
 <p align="center">
-An interactive space and Earth exploration project focused on understanding environmental challenges such as wildfires and drought.
+An interactive Earth exploration project focused on understanding environmental challenges such as wildfires and drought.
 </p>
 
 <p align="center">
@@ -180,13 +180,15 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rijesh033&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true" width="100%" alt="GitHub Activity Graph">
+  <a href="https://github-readme-activity-graph.vercel.app/graph?username=Rijesh033">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rijesh033&theme=default&hide_border=true&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0" width="100%" alt="GitHub Activity Graph">
+  </a>
 </p>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    ✦ LEETCODE ✦                                -->
+<!--                     ✦ LEETCODE ✦                               -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🧩 LeetCode Journey</h2>
@@ -218,10 +220,9 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 </p>
 
 <!--
-═══════════════════════════════════════════════════════════════════
 🐍 CONTRIBUTION SNAKE SETUP
 
-Create the file:
+Create this file:
 
 .github/workflows/snake.yml
 
@@ -256,8 +257,6 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-═══════════════════════════════════════════════════════════════════
 -->
 
 ---
@@ -301,14 +300,14 @@ jobs:
 </table>
 
 <!--
-IMPORTANT:
-Upload both certificate images to your GitHub repository root.
+UPLOAD YOUR CERTIFICATES:
 
-Rename the files exactly as:
+Upload these images to the root of this repository:
+
 certi.jpeg
 certiiiiii.jpeg
 
-If the names are different, update the image paths above.
+The README uses these exact filenames.
 -->
 
 ---
@@ -327,11 +326,9 @@ If the names are different, update the image paths above.
   <a href="https://www.linkedin.com/in/rijesh-s-b11093371">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  &nbsp;
   <a href="https://github.com/Rijesh033">
     <img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
   </a>
-  &nbsp;
   <a href="https://leetcode.com/u/Rijesh033">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
   </a>
