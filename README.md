@@ -1,7 +1,3 @@
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                         PINK PROFILE                              -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=Rijesh%20S&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Developer%20%7C%20Tech%20Explorer%20%7C%20Problem%20Solver&descAlignY=60&descSize=20">
@@ -9,10 +5,6 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=Rijesh%20S&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Developer%20%7C%20Tech%20Explorer%20%7C%20Problem%20Solver&descAlignY=60&descSize=20" width="100%" alt="Profile Banner">
   </picture>
 </p>
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                            INTRO                                 -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h1 align="center">Hey there, I'm Rijesh S 👋</h1>
 
@@ -32,10 +24,6 @@
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                          ABOUT ME                                -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
 <h2 align="center">🌸 About Me</h2>
 
 <table width="100%">
@@ -45,17 +33,17 @@
 ### Hey! I'm Rijesh ✨
 
 - 🎓 Computer Science Engineering student
-- 💻 Interested in **AI, Machine Learning & Cybersecurity**
+- 💻 Interested in AI, Machine Learning & Cybersecurity
 - 🌱 Constantly learning and improving my programming skills
 - 🚀 Building projects that combine creativity and technology
 - 🧩 Participating in hackathons and collaborative projects
 - 🔐 Exploring cybersecurity and intelligent systems
-- 🎯 My goal is to become a skilled developer and build technology that makes a difference
+- 🎯 Aspiring developer passionate about technology and innovation
 - 🤝 Open to collaboration, innovation and new opportunities
 
 <br>
 
-> *"The best way to learn is to build something you don't know how to build yet."*
+> "The best way to learn is to build something you don't know how to build yet."
 
 </td>
 
@@ -66,10 +54,6 @@
 </table>
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                          TECH STACK                              -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">⚙️ Tech Stack & Tools</h2>
 
@@ -82,10 +66,6 @@
 </p>
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                          PROJECTS                                -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🚀 Projects & Experiments</h2>
 
@@ -177,10 +157,6 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                        GITHUB STATS                              -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
@@ -193,24 +169,6 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 </p>
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                      ACTIVITY GRAPH                              -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-<h2 align="center">📈 GitHub Activity</h2>
-
-<p align="center">
-  <a href="https://github.com/Rijesh033">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rijesh033&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%">
-  </a>
-</p>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                          LEETCODE                               -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🧩 LeetCode Journey</h2>
 
@@ -226,10 +184,6 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                     CONTRIBUTION SNAKE                           -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
 <h2 align="center">🐍 My Contribution Journey</h2>
 
 <p align="center">
@@ -241,15 +195,13 @@ A travel-oriented application concept for organizing trips, tracking expenses an
 </p>
 
 <!--
-═══════════════════════════════════════════════════════════════════
+SNAKE SETUP
 
-CONTRIBUTION SNAKE SETUP
-
-Create this file:
+Create the following file:
 
 .github/workflows/snake.yml
 
-Paste the following:
+Paste:
 
 name: Generate Contribution Snake
 
@@ -281,14 +233,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-═══════════════════════════════════════════════════════════════════
 -->
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                      HACKATHONS & AWARDS                         -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🏆 Hackathons & Achievements</h2>
 
@@ -331,23 +278,15 @@ Certificate of participation in the National Level 24 Hours Hackathon at Sriniva
 </table>
 
 <!--
-CERTIFICATE IMAGE SETUP:
+UPLOAD YOUR CERTIFICATES INTO THE REPOSITORY ROOT.
 
-Upload both certificate images into the root of this repository.
+Rename:
 
-Rename them exactly:
-
-certi.jpeg
-certiiiiii.jpeg
-
-The README uses these filenames.
+NASA certificate: certi.jpeg
+Hackathon certificate: certiiiiii.jpeg
 -->
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                           CONNECT                                -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">💌 Let's Connect</h2>
 
@@ -388,10 +327,6 @@ The README uses these filenames.
 </p>
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                           FOOTER                                 -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
 <i>Thanks for visiting my GitHub profile 🌸</i>
